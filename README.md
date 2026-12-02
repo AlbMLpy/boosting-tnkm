@@ -127,5 +127,13 @@ Run the following commands from the repository root unless noted otherwise.
 If you find this repository useful in your work, please cite the paper:
 
 ```bibtex
-In Progress!
+@misc{saiapin2026gradientboostingefficientrank,
+      title={Gradient Boosting for Efficient Rank Discovery in Tensor Network Kernel Machines}, 
+      author={Albert Saiapin and Kim Batselier},
+      year={2026},
+      eprint={2611.08093},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2611.08093}, 
+}
 ```
